@@ -1,0 +1,10 @@
+<web-app>
+  <servlet>
+    <servlet-name>TranslateServlet</servlet-name>
+    <servlet-class>TranslateServlet</servlet-class>
+  </servlet>
+  <servlet-mapping>
+    <servlet-name>TranslateServlet</servlet-name>
+    <url-pattern>/TranslateServlet</url-pattern>
+  </servlet-mapping>
+</web-app>
